@@ -18,14 +18,14 @@ export default function MessageScreen({ onNext }) {
                     whileTap={{ scale: 0.95 }}
                     layoutId="envelope"
                 >
-                    <div className="w-72 h-48 bg-rose-200 rounded-lg shadow-xl flex items-center justify-center relative overflow-hidden">
-                        <div className="absolute inset-0 border-t-100 border-r-144 border-l-144 border-t-rose-300/50 border-r-transparent border-l-transparent" />
-                        <div className="absolute bottom-0 w-full h-1/2 bg-rose-300/30" />
+                    <div className="w-72 h-48 bg-purple-200 rounded-lg shadow-xl flex items-center justify-center relative overflow-hidden">
+                        <div className="absolute inset-0 border-t-100 border-r-144 border-l-144 border-t-purple-300/50 border-r-transparent border-l-transparent" />
+                        <div className="absolute bottom-0 w-full h-1/2 bg-purple-300/30" />
                         <div className="bg-white/70 backdrop-blur-md  shadow-md rounded-full p-3 relative">
-                            <Mail className="text-rose-500 w-10 h-10" />
+                            <Mail className="text-purple-500 w-10 h-10" />
                         </div>
                     </div>
-                    <p className="mt-6 text-rose-500/70 text-sm font-medium text-center animate-pulse">Tap to read letter</p>
+                    <p className="mt-6 text-purple-500/70 text-sm font-medium text-center animate-pulse">Tap to read letter</p>
                 </motion.button>
             ) : (
                 <motion.div
@@ -35,13 +35,14 @@ export default function MessageScreen({ onNext }) {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                 >
 
-                    <h3 className="font-dancing text-3xl font-medium text-rose-500/85 mb-4">For you,</h3>
+                    <h3 className="font-dancing text-3xl font-medium text-purple-500/85 mb-4">For you on your special day,</h3>
 
                     <div className="text-gray-700 leading-relaxed whitespace-pre-wrap max-h-67 overflow-auto">
                         <p>
-                            I wanted to make something a little different for you, just to remind you how much you mean to me.
-                            Thank you for being my person. Thank you for the laughs, the patience, and for sharing your world with me.
-                            You are genuinely wonderful, and I hope this little surprise made you smile today.
+                            Today is all about celebrating YOU and the amazing person you are. 
+                            Your kindness, your strength, and your beautiful spirit inspire everyone around you. 
+                            I hope this day brings you as much joy as you bring to others. 
+                            Thank you for being the incredible woman you are. Happy Birthday! 🎂💜
                         </p>
                     </div>
                     <motion.div

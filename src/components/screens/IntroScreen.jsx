@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Heart } from "lucide-react";
+import { Gift } from "lucide-react";
 
 export default function IntroScreen({ onNext }) {
   return (
@@ -7,8 +7,8 @@ export default function IntroScreen({ onNext }) {
       className="flex flex-col items-center justify-center relative text-center "
     >
       <motion.div >
-        <h1 className="text-4xl md:text-5xl font-dancing font-semibold text-rose-500/85 tracking-wide">
-          Just for you
+        <h1 className="text-4xl md:text-5xl font-dancing font-semibold text-purple-500/85 tracking-wide">
+          Happy Birthday! 🎉
         </h1>
       </motion.div>
 
@@ -18,16 +18,16 @@ export default function IntroScreen({ onNext }) {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >
-        <div className="absolute inset-0 bg-rose-300/60 rounded-full blur-xl opacity-50 group-hover:opacity-80 transition-opacity duration-500" />
-        <div className="relative w-32 h-32 bg-white rounded-full shadow-xl flex items-center justify-center border-4 border-rose-100">
+        <div className="absolute inset-0 bg-purple-300/60 rounded-full blur-xl opacity-50 group-hover:opacity-80 transition-opacity duration-500" />
+        <div className="relative w-32 h-32 bg-white rounded-full shadow-xl flex items-center justify-center border-4 border-purple-100">
           <motion.div
           >
-            <Heart className="w-14 h-14 text-rose-400 fill-current" />
+            <Gift className="w-14 h-14 text-purple-400 fill-current" />
           </motion.div>
         </div>
       </motion.button>
-      <p className="text-rose-400/70 text-sm font-medium tracking-wide mt-4">
-        Tap to open
+      <p className="text-purple-400/70 text-sm font-medium tracking-wide mt-4">
+        Tap to unwrap
       </p>
 
     </motion.div>

@@ -8,9 +8,9 @@ export default function OutroScreen() {
         <img src="/gifs/happy.gif" alt="happy gif" className="w-40" />
       </div>
 
-      <h1 className="text-4xl md:text-5xl font-dancing text-rose-500/85 font-semibold mb-3">You're the best</h1>
-      <p className="text-rose-400/80">Don't ever forget it</p>
-      <p className="text-rose-400/80">ilysm mistyyy</p>
+      <h1 className="text-4xl md:text-5xl font-dancing text-purple-500/85 font-semibold mb-3">Have an amazing day! 🎊</h1>
+      <p className="text-purple-400/80">Wishing you all the happiness in the world</p>
+      <p className="text-purple-400/80">Happy Birthday to an incredible friend! 💜</p>
 
     </div>
   );

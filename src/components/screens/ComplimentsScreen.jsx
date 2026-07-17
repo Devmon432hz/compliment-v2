@@ -17,15 +17,15 @@ const Card = ({ text, isOpen, onClick }) => {
             >
                 {/* Front */}
                 <div
-                    className="absolute inset-0 bg-rose-100 flex items-center justify-center text-rose-600 font-semibold rounded-xl shadow-xl"
+                    className="absolute inset-0 bg-purple-100 flex items-center justify-center text-purple-600 font-semibold rounded-xl shadow-xl"
                     style={{ backfaceVisibility: "hidden" }}
                 >
-                    Tap to open 💌
+                    Tap to open 🎁
                 </div>
 
                 {/* Back */}
                 <div
-                    className="absolute inset-0 bg-white p-4 shadow-xl flex items-center justify-center text-center border-2 border-rose-200 rounded-xl"
+                    className="absolute inset-0 bg-white p-4 shadow-xl flex items-center justify-center text-center border-2 border-purple-200 rounded-xl"
                     style={{
                         transform: "rotateY(180deg)",
                         backfaceVisibility: "hidden",
@@ -46,9 +46,9 @@ export default function ComplimentsScreen({ onNext }) {
     const [openCards, setOpenCards] = useState([]);
 
     const compliments = [
-        "Being around you makes even ordinary days feel special.",
-        "I love how your eyes light up when you talk about things you love.",
-        "Your laugh is literally my favorite sound in the entire universe. Never stop."
+        "Wishing you a year filled with laughter, adventure, and all the happiness your heart can hold.",
+        "You deserve every good thing coming your way. Happy Birthday to someone truly special.",
+        "Thank you for bringing light and joy into the lives of everyone around you. Happy Birthday!"
     ];
 
     const handleOpen = (index) => {
@@ -64,8 +64,8 @@ export default function ComplimentsScreen({ onNext }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
         >
-            <h2 className="text-4xl md:text-5xl font-dancing font-semibold text-rose-500/85 mb-12 text-center">
-                My favorite things about you
+            <h2 className="text-4xl md:text-5xl font-dancing font-semibold text-purple-500/85 mb-12 text-center">
+                Birthday Wishes for You
             </h2>
 
             {/* All cards visible immediately */}
@@ -84,7 +84,7 @@ export default function ComplimentsScreen({ onNext }) {
                 onClick={onNext}
                 className="mt-8"
             >
-                One more thing <MoveRight size={18} className="mt-0.5" />
+                Special message <MoveRight size={18} className="mt-0.5" />
             </Button>
         </motion.div>
     );
