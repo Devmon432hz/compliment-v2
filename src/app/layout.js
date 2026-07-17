@@ -15,7 +15,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${outfit.className} bg-purple-50 antialiased select-none`}
+        className={`${outfit.className} antialiased select-none`}
+        style={{
+          background: 'linear-gradient(135deg, #fce7f3 0%, #f3e8ff 50%, #e0e7ff 100%)',
+          minHeight: '100vh'
+        }}
       >
         {children}
       </body>

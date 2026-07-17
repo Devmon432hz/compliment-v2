@@ -3,7 +3,13 @@ import { useState } from "react";
 import { Button } from "../Button";
 import { MoveRight } from "lucide-react";
 
-const Card = ({ text, isOpen, onClick }) => {
+const Card = ({ text, isOpen, onClick, index }) => {
+    const gradients = [
+        'from-pink-300 to-rose-300',
+        'from-purple-300 to-indigo-300',
+        'from-purple-300 to-pink-300'
+    ];
+    
     return (
         <div
             className="relative w-40 h-48 cursor-pointer"
@@ -17,21 +23,24 @@ const Card = ({ text, isOpen, onClick }) => {
             >
                 {/* Front */}
                 <div
-                    className="absolute inset-0 bg-purple-100 flex items-center justify-center text-purple-600 font-semibold rounded-xl shadow-xl"
+                    className={`absolute inset-0 bg-gradient-to-br ${gradients[index]} flex items-center justify-center text-white font-semibold rounded-2xl shadow-2xl`}
                     style={{ backfaceVisibility: "hidden" }}
                 >
-                    Tap to open 🎁
+                    <div className="text-center">
+                        <p className="text-4xl mb-2">🎁</p>
+                        <p className="text-sm">Tap to open</p>
+                    </div>
                 </div>
 
                 {/* Back */}
                 <div
-                    className="absolute inset-0 bg-white p-4 shadow-xl flex items-center justify-center text-center border-2 border-purple-200 rounded-xl"
+                    className="absolute inset-0 bg-gradient-to-br from-white to-pink-50 p-4 shadow-2xl flex items-center justify-center text-center border-2 border-pink-200 rounded-2xl"
                     style={{
                         transform: "rotateY(180deg)",
                         backfaceVisibility: "hidden",
                     }}
                 >
-                    <p className="text-sm text-gray-700 font-medium leading-relaxed">
+                    <p className="text-sm text-gray-800 font-medium leading-relaxed">
                         {text}
                     </p>
                 </div>
@@ -46,9 +55,9 @@ export default function ComplimentsScreen({ onNext }) {
     const [openCards, setOpenCards] = useState([]);
 
     const compliments = [
-        "Wishing you a year filled with laughter, adventure, and all the happiness your heart can hold.",
-        "You deserve every good thing coming your way. Happy Birthday to someone truly special.",
-        "Thank you for bringing light and joy into the lives of everyone around you. Happy Birthday!"
+        "24 looks amazing on you! Wishing you a year filled with endless adventures, genuine connections, and moments that make your heart smile.",
+        "You're not just a year older, you're a year wiser, stronger, and more beautiful than ever. Enjoy every second of this special day!",
+        "Here's to celebrating YOU and the incredible woman you've become. May this year bring you love, laughter, and all your dreams coming true!"
     ];
 
     const handleOpen = (index) => {
@@ -64,7 +73,7 @@ export default function ComplimentsScreen({ onNext }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
         >
-            <h2 className="text-4xl md:text-5xl font-dancing font-semibold text-purple-500/85 mb-12 text-center">
+            <h2 className="text-5xl md:text-6xl font-dancing font-semibold bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 bg-clip-text text-transparent mb-12 text-center">
                 Birthday Wishes for You
             </h2>
 
@@ -73,6 +82,7 @@ export default function ComplimentsScreen({ onNext }) {
                 {compliments.map((text, index) => (
                     <Card
                         key={index}
+                        index={index}
                         text={text}
                         isOpen={openCards.includes(index)}
                         onClick={() => handleOpen(index)}

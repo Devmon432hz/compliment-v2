@@ -6,7 +6,7 @@ export function Button({ onClick, children, className = "" }) {
             whileHover={{ scale: 1.02, }}
             whileTap={{ scale: 0.97 }}
             onClick={onClick}
-            className={`px-8 py-3 bg-linear-to-r from-purple-400 to-purple-500/75 text-white rounded-full font-medium tracking-wide drop-shadow-2xl shadow-xl hover:shadow-purple-400/25 shadow-purple-200 transition-all duration-300 flex items-center gap-2 will-change-transform ${className}`}
+            className={`px-8 py-3 bg-gradient-to-r from-pink-400 via-purple-400 to-indigo-400 text-white rounded-full font-medium tracking-wide drop-shadow-2xl shadow-xl hover:shadow-pink-400/50 shadow-pink-200 transition-all duration-300 flex items-center gap-2 will-change-transform ${className}`}
         >
             {children}
         </motion.button>

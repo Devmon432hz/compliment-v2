@@ -3,9 +3,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f3e8ff;
+  --background: linear-gradient(135deg, #fce7f3 0%, #f3e8ff 50%, #e0e7ff 100%);
   --foreground: #383531;
-  --primiary: #a855f7;
+  --primiary: #d946ef;
 }
 
 @theme inline {
@@ -17,8 +17,9 @@
 }
 
 body {
-  background: var(--background);
+  background: linear-gradient(135deg, #fce7f3 0%, #f3e8ff 50%, #e0e7ff 100%);
   color: var(--foreground);
+  min-height: 100vh;
 }
 
 .font-dancing {
